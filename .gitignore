@@ -1,0 +1,10 @@
+.env
+*.out
+bin/
+/profile
+/temperature
+/fizzbuzz
+/safediv
+/wordfreq
+/shapes-demo
+/urlcheck
